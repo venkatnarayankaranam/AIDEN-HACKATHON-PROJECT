@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment files
+.env
+*.env
+
+# Build / distribution
+build/
+dist/
+
+# Git
+.git
+
+# Pytest cache
+.pytest_cache/
+
+# Local caches and large generated files
+analysis_cache.json
+cache.json
+file_cache.json
+image_cache.json
+
+# Editor directories
+.vscode/
